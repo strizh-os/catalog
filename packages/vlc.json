@@ -1,0 +1,14 @@
+{
+  "id": "vlc",
+  "group": "media",
+  "name": "VLC",
+  "what": "Открывает любое видео и музыку",
+  "who": "Если какой-то файл не открывается",
+  "start": [
+    "Правая кнопка по видео, «Открыть с помощью», VLC"
+  ],
+  "source": {
+    "winget": "VideoLAN.VLC"
+  },
+  "open": "VLC media player"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "onlyoffice",
+  "group": "papers",
+  "name": "ONLYOFFICE",
+  "what": "Тексты, таблицы и презентации. Похож на Microsoft Office",
+  "who": "Если важно, чтобы документ Word выглядел так же",
+  "start": [
+    "Документы сразу сохраняются в форматах Word и Excel"
+  ],
+  "source": {
+    "winget": "ONLYOFFICE.DesktopEditors"
+  },
+  "open": "ONLYOFFICE"
+}

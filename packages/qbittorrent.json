@@ -1,0 +1,15 @@
+{
+  "id": "qbittorrent",
+  "group": "media",
+  "name": "qBittorrent",
+  "what": "Загрузка торрентов без рекламы",
+  "who": "Большие файлы и раздачи",
+  "start": [
+    "Откройте файл .torrent или ссылку magnet",
+    "Папку для загрузок можно сменить в настройках"
+  ],
+  "source": {
+    "winget": "qBittorrent.qBittorrent"
+  },
+  "open": "qBittorrent"
+}

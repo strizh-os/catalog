@@ -1,0 +1,14 @@
+{
+  "id": "gimp",
+  "group": "media",
+  "name": "GIMP",
+  "what": "Большой редактор картинок",
+  "who": "Когда Paint уже мало",
+  "start": [
+    "Свои рисунки он хранит в .xcf, а для .jpg и .png есть «Экспортировать как»"
+  ],
+  "source": {
+    "winget": "GIMP.GIMP.3"
+  },
+  "open": "GIMP"
+}

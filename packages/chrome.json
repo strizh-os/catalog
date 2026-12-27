@@ -1,0 +1,16 @@
+{
+  "id": "chrome",
+  "group": "browser",
+  "name": "Google Chrome",
+  "what": "Браузер Google с синхронизацией через аккаунт",
+  "who": "Если закладки и пароли уже в Google",
+  "start": [
+    "Чтобы ссылки открывались в нём, нажмите «Сделать основным»",
+    "Войдите в аккаунт, и закладки с паролями появятся сами"
+  ],
+  "source": {
+    "winget": "Google.Chrome"
+  },
+  "open": "Google Chrome",
+  "after": "defaults"
+}

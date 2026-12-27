@@ -1,0 +1,16 @@
+{
+  "id": "epic",
+  "group": "games",
+  "name": "Epic Games",
+  "what": "Магазин игр, каждую неделю раздаёт игру бесплатно",
+  "who": "Fortnite и бесплатные раздачи",
+  "start": [
+    "Войдите или создайте аккаунт",
+    "Раздачи недели лежат в магазине внизу главной страницы"
+  ],
+  "source": {
+    "winget": "EpicGames.EpicGamesLauncher"
+  },
+  "need": "Аккаунт Epic",
+  "open": "Epic Games Launcher"
+}

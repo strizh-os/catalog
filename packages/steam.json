@@ -1,0 +1,15 @@
+{
+  "id": "steam",
+  "group": "games",
+  "name": "Steam",
+  "what": "Магазин и библиотека игр",
+  "who": "Почти все игры на ПК",
+  "start": [
+    "Войдите в аккаунт, игры появятся в библиотеке"
+  ],
+  "source": {
+    "winget": "Valve.Steam"
+  },
+  "need": "Аккаунт Steam",
+  "open": "Steam"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "telegram",
+  "group": "talk",
+  "name": "Telegram",
+  "what": "Переписка, каналы и звонки",
+  "who": "Почти всем",
+  "start": [
+    "Откройте Telegram на телефоне: «Настройки», «Устройства», «Подключить устройство»",
+    "Наведите камеру на код на экране"
+  ],
+  "source": {
+    "winget": "Telegram.TelegramDesktop"
+  },
+  "need": "Телефон с Telegram",
+  "open": "Telegram"
+}

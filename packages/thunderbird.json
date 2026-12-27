@@ -1,0 +1,16 @@
+{
+  "id": "thunderbird",
+  "group": "talk",
+  "name": "Thunderbird",
+  "what": "Почта из всех ящиков в одном окне",
+  "who": "Если почты больше одной",
+  "start": [
+    "Введите адрес и пароль, остальное он найдёт сам",
+    "Для Gmail и Яндекса вход откроется в окне браузера"
+  ],
+  "source": {
+    "winget": "Mozilla.Thunderbird"
+  },
+  "need": "Почтовый ящик",
+  "open": "Thunderbird"
+}

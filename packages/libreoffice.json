@@ -1,0 +1,15 @@
+{
+  "id": "libreoffice",
+  "group": "papers",
+  "name": "LibreOffice",
+  "what": "Тексты, таблицы и презентации. Бесплатно, работает без интернета",
+  "who": "Замена Word и Excel на каждый день",
+  "start": [
+    "Файлы Word и Excel открываются как обычно",
+    "Чтобы сохранять в формате Word: «Сохранить как», тип .docx"
+  ],
+  "source": {
+    "winget": "TheDocumentFoundation.LibreOffice"
+  },
+  "open": "LibreOffice"
+}
