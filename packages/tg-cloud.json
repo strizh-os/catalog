@@ -1,0 +1,19 @@
+{
+  "id": "tg-cloud",
+  "group": "cloud",
+  "name": "TG-Cloud",
+  "what": "Хранит файлы в вашем Telegram",
+  "who": "Кому не хватает места в обычных облаках",
+  "start": [
+    "Откройте TG-Cloud и войдите в свой Telegram",
+    "Создайте диск: это закрытый канал, который видите только вы",
+    "Не храните там единственную копию важного: Telegram может закрыть аккаунт"
+  ],
+  "source": {
+    "release": "https://github.com/strizh-os/tg-cloud/releases/download/v1.9.2/TG-Cloud-1.9.2.msi",
+    "size": 215343826,
+    "sha256": "c7ff532ec4d82c37508b7c920123fa5c82545be62700221aca783dda78b0a1df"
+  },
+  "need": "Аккаунт Telegram. Если Telegram у вас не открывается, понадобится VPN",
+  "open": "TG-Cloud"
+}

@@ -34,6 +34,7 @@
 - `need`: что понадобится, например аккаунт
 - `source`: откуда берётся
   - `{"winget": "Издатель.Программа"}`
+  - `{"release": "https://github.com/strizh-os/…/файл.msi", "size": байты, "sha256": "…"}`: только наши собственные программы
   - `{"cloud": "drive"}`: вход через браузер. Есть `drive`, `yandex`, `onedrive`, `dropbox`, `box`, `pcloud`, `mega`
   - `{"webdav": true}`: свой сервер
 - `open`: название ярлыка в меню
