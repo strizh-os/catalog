@@ -10,9 +10,9 @@
     "Не храните там единственную копию важного: Telegram может закрыть аккаунт"
   ],
   "source": {
-    "release": "https://github.com/strizh-os/tg-cloud/releases/download/v1.9.2/TG-Cloud-1.9.2.msi",
-    "size": 215343826,
-    "sha256": "c7ff532ec4d82c37508b7c920123fa5c82545be62700221aca783dda78b0a1df"
+    "release": "https://github.com/strizh-os/tg-cloud/releases/download/v1.9.3/TG-Cloud-1.9.3.msi",
+    "size": 215667410,
+    "sha256": "cf2bdd4c07b178e7ca660c2636c6e3865a63815e63c24b36303eb5b7b6e89bc1"
   },
   "need": "Аккаунт Telegram. Если Telegram у вас не открывается, понадобится VPN",
   "open": "TG-Cloud"
