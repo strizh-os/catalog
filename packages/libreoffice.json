@@ -2,8 +2,14 @@
   "id": "libreoffice",
   "group": "papers",
   "name": "LibreOffice",
-  "what": "Тексты, таблицы и презентации. Бесплатно, работает без интернета",
-  "who": "Замена Word и Excel на каждый день",
+  "what": "Тексты, таблицы и презентации",
+  "about": [
+    "Полный офисный пакет: текстовый редактор Writer, таблицы Calc, презентации Impress, рисунки Draw и базы данных Base.",
+    "Открывает и сохраняет файлы Word, Excel и PowerPoint. Работает без интернета и без аккаунта."
+  ],
+  "author": "The Document Foundation",
+  "license": "MPL-2.0",
+  "site": "https://www.libreoffice.org/",
   "start": [
     "Файлы Word и Excel открываются как обычно",
     "Чтобы сохранять в формате Word: «Сохранить как», тип .docx"
@@ -11,5 +17,6 @@
   "source": {
     "winget": "TheDocumentFoundation.LibreOffice"
   },
-  "open": "LibreOffice"
+  "open": "LibreOffice",
+  "icon": "414430a12505f5eba9cca43011fe872ede863b1499b7862398adcc1109e61848"
 }

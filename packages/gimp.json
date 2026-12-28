@@ -2,13 +2,24 @@
   "id": "gimp",
   "group": "media",
   "name": "GIMP",
-  "what": "Большой редактор картинок",
-  "who": "Когда Paint уже мало",
+  "what": "Большой редактор изображений",
+  "about": [
+    "Редактор для фотографий и рисунков: слои, маски, кисти, цветокоррекция, фильтры. Открывает JPG, PNG, PSD, RAW и десятки других форматов.",
+    "Возможности расширяются дополнениями и скриптами."
+  ],
+  "author": "The GIMP Team",
+  "license": "GPL-3.0",
+  "site": "https://www.gimp.org/",
   "start": [
     "Свои рисунки он хранит в .xcf, а для .jpg и .png есть «Экспортировать как»"
   ],
   "source": {
     "winget": "GIMP.GIMP.3"
   },
-  "open": "GIMP"
+  "open": "GIMP",
+  "icon": "b05125dbaf28f3ee7505aa0ff6afb794d021d6b43c21c6420f6a7a0704270dc7",
+  "shots": [
+    "06184db3bb7db3eff658ae5e6f56ea4903bf66f40d3ca00f147cf21c6fe996e1",
+    "a3387b10a05c8836e6668dc528c1fec86866daef721c405096129b11c55884f1"
+  ]
 }

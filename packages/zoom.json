@@ -2,13 +2,25 @@
   "id": "zoom",
   "group": "talk",
   "name": "Zoom",
-  "what": "Видеовстречи по ссылке",
-  "who": "Учёба и работа по видео",
+  "what": "Видеовстречи и звонки",
+  "about": [
+    "Видеовстречи по ссылке, показ экрана, чат и запись. К встрече можно присоединиться без аккаунта.",
+    "Есть виртуальный фон, реакции, залы для групп и доска для заметок."
+  ],
+  "author": "Zoom Communications, Inc.",
+  "license": "free",
+  "site": "https://zoom.us/",
   "start": [
     "Чтобы войти на встречу, аккаунт не нужен: хватит ссылки"
   ],
   "source": {
     "winget": "Zoom.Zoom"
   },
-  "open": "Zoom Workplace"
+  "open": "Zoom Workplace",
+  "icon": "e018242335d6bc76ac70932e97442ff4c62d9e99f08f9c000e9ab855454e10c3",
+  "shots": [
+    "bbec6055fb6b1eb7723c22060224c0f8012a9e0bc02b979172b2750fa0b44032",
+    "364d3d0418fc023546ca17af2d19b364d0a6c39a3242c3a87b9d35f343de5eb2",
+    "4bbb6897905534eae43f77394a475b13c83612a28afb4a0b1425ba45d07add9d"
+  ]
 }

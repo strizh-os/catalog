@@ -2,8 +2,14 @@
   "id": "telegram",
   "group": "talk",
   "name": "Telegram",
-  "what": "Переписка, каналы и звонки",
-  "who": "Почти всем",
+  "what": "Мессенджер с каналами и звонками",
+  "about": [
+    "Переписка, каналы, группы, звонки и отправка файлов до 2 ГБ. Сообщения синхронизируются со всеми устройствами.",
+    "Есть папки чатов, темы оформления, боты и несколько аккаунтов сразу."
+  ],
+  "author": "Telegram FZ-LLC",
+  "license": "GPL-3.0",
+  "site": "https://desktop.telegram.org/",
   "start": [
     "Откройте Telegram на телефоне: «Настройки», «Устройства», «Подключить устройство»",
     "Наведите камеру на код на экране"
@@ -11,6 +17,12 @@
   "source": {
     "winget": "Telegram.TelegramDesktop"
   },
-  "need": "Телефон с Telegram",
-  "open": "Telegram"
+  "open": "Telegram",
+  "icon": "e6bf2610b0f21dab53bbe3daca5ae0c1da057f26c3641cc9d7c852ae571202d2",
+  "shots": [
+    "eade3c8f3a8b2d9a500e6ddef341223f8e2a8a6fdc93cff33763c250ae8c135b",
+    "e7b52214069d4f7a29b9922950724bd87c57b5f83b12b7862a4cfb9c31bbad90",
+    "028fd415fa07e2048fb124a5ac41ebc5b9850062e91a583d914b312508e8e126",
+    "7f16fb8829301f6dfa5fbbc29ad10270c348e93a45294bb2f856fa7984e91ea5"
+  ]
 }

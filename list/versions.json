@@ -1,0 +1,70 @@
+{
+ "bitwarden": {
+  "size": 210551998,
+  "version": "2026.11.2"
+ },
+ "chrome": {
+  "size": 177389568,
+  "version": "159.0.8154.113"
+ },
+ "discord": {
+  "size": 164678072,
+  "version": "1.0.9275"
+ },
+ "epic": {
+  "size": 264237056,
+  "version": "1.3.210.0"
+ },
+ "firefox": {
+  "size": 97443160,
+  "version": "162.0.2"
+ },
+ "gimp": {
+  "size": 185816224,
+  "version": "3.2.8.0"
+ },
+ "libreoffice": {
+  "size": 376360960,
+  "version": "26.8.4.1"
+ },
+ "obs": {
+  "size": 193809816,
+  "version": "33.0.3"
+ },
+ "obsidian": {
+  "size": 339406872,
+  "version": "1.15.1"
+ },
+ "onlyoffice": {
+  "size": 299860896,
+  "version": "10.0.0"
+ },
+ "qbittorrent": {
+  "size": 50744180,
+  "version": "5.3.2"
+ },
+ "steam": {
+  "size": 2380800,
+  "version": "2.10.91.91"
+ },
+ "telegram": {
+  "size": 70837512,
+  "version": "7.5.4"
+ },
+ "thunderbird": {
+  "size": 90004424,
+  "version": "162.0"
+ },
+ "vlc": {
+  "size": 46269360,
+  "version": "3.0.24"
+ },
+ "yandex-browser": {
+  "size": 231117008,
+  "version": "26.12.1.2556"
+ },
+ "zoom": {
+  "size": 222436864,
+  "version": "7.3.55624"
+ }
+}

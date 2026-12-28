@@ -3,7 +3,13 @@
   "group": "media",
   "name": "qBittorrent",
   "what": "Загрузка торрентов без рекламы",
-  "who": "Большие файлы и раздачи",
+  "about": [
+    "Торрент-клиент с открытым кодом и без рекламы. Есть поиск, очередь, ограничение скорости по расписанию и выбор отдельных файлов в раздаче.",
+    "Поддерживает magnet-ссылки, RSS и управление через браузер."
+  ],
+  "author": "The qBittorrent project",
+  "license": "GPL-3.0",
+  "site": "https://www.qbittorrent.org/",
   "start": [
     "Откройте файл .torrent или ссылку magnet",
     "Папку для загрузок можно сменить в настройках"
@@ -11,5 +17,11 @@
   "source": {
     "winget": "qBittorrent.qBittorrent"
   },
-  "open": "qBittorrent"
+  "open": "qBittorrent",
+  "icon": "57e8d6ea355d20b5949eb7c978533e0b5bf9a4567eb0bc62e1aa2850c060bd9b",
+  "shots": [
+    "3848b019c567203ea7048b40ec06dab71e596873840621d4b550b6dcfe1b58fe",
+    "f540fa97b1d8df1ba043ae26b8f110b90ea214290cb2b6542ac304796b243263",
+    "53ab3213e6178bc84a579a54d6029b411b6bd5ce4882510b34a58f32ac468acb"
+  ]
 }

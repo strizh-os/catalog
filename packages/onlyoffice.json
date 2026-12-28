@@ -2,13 +2,26 @@
   "id": "onlyoffice",
   "group": "papers",
   "name": "ONLYOFFICE",
-  "what": "Тексты, таблицы и презентации. Похож на Microsoft Office",
-  "who": "Если важно, чтобы документ Word выглядел так же",
+  "what": "Документы, таблицы, презентации и PDF",
+  "about": [
+    "Офисный пакет, который изначально работает с форматами Word, Excel и PowerPoint и хорошо сохраняет их вид.",
+    "Все документы открываются вкладками в одном окне. Можно заполнять и править PDF, ставить дополнения и работать вместе через облако."
+  ],
+  "author": "Ascensio System SIA",
+  "license": "AGPL-3.0",
+  "site": "https://www.onlyoffice.com/",
   "start": [
     "Документы сразу сохраняются в форматах Word и Excel"
   ],
   "source": {
     "winget": "ONLYOFFICE.DesktopEditors"
   },
-  "open": "ONLYOFFICE"
+  "open": "ONLYOFFICE",
+  "icon": "1f680ee9562b0a441f0226a2e4614509689234cf232cb3421b0973890efdd967",
+  "shots": [
+    "9fc10610d2e7bcb27b6f979cc1a08572c8da661ee03898f737ecdd40ba39e489",
+    "73a93d4ab02ee78a1a983a9db3b3058e9043302377636df9ce78323c734b7d0c",
+    "2fa8bfa7559c3dbeadc5ab6e465d8e81207df799aa5a8505e72e1375f485fcf1",
+    "29a195960b640204688c85382a101d791a402e7e88fb4f44b503bc3f10733d31"
+  ]
 }

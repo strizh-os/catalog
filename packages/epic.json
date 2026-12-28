@@ -2,8 +2,14 @@
   "id": "epic",
   "group": "games",
   "name": "Epic Games",
-  "what": "Магазин игр, каждую неделю раздаёт игру бесплатно",
-  "who": "Fortnite и бесплатные раздачи",
+  "what": "Магазин и библиотека игр",
+  "about": [
+    "Магазин игр от создателей Fortnite. Покупки, обновления и сохранения в одном месте.",
+    "Каждую неделю магазин раздаёт игры бесплатно, они остаются в библиотеке навсегда."
+  ],
+  "author": "Epic Games, Inc.",
+  "license": "free",
+  "site": "https://store.epicgames.com/",
   "start": [
     "Войдите или создайте аккаунт",
     "Раздачи недели лежат в магазине внизу главной страницы"
@@ -11,6 +17,11 @@
   "source": {
     "winget": "EpicGames.EpicGamesLauncher"
   },
-  "need": "Аккаунт Epic",
-  "open": "Epic Games Launcher"
+  "open": "Epic Games Launcher",
+  "icon": "37af444696c7b89fc4bf8f04737acf1d687ec6a41c96c48ef74c951e15f01e2e",
+  "shots": [
+    "540c172051cbd7f25b6a3cb480827a7807f1f72d5d341c8c6c8f3051bcadb0e8",
+    "e8d05f4553f9184cc35cc8e4b332b934c33af2d5ea3916f74c3fe786a432cc5f",
+    "acf9b92cad1c9fa68cd3464df1b0d3a224f49857cc7a3edc8cc36f1745eca6ce"
+  ]
 }

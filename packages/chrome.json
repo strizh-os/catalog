@@ -2,8 +2,14 @@
   "id": "chrome",
   "group": "browser",
   "name": "Google Chrome",
-  "what": "Браузер Google с синхронизацией через аккаунт",
-  "who": "Если закладки и пароли уже в Google",
+  "what": "Браузер Google",
+  "about": [
+    "Быстрый браузер с самым большим магазином расширений. Закладки, пароли и история синхронизируются через аккаунт Google.",
+    "Умеет переводить страницы, открывать PDF и предупреждает об опасных сайтах."
+  ],
+  "author": "Google",
+  "license": "free",
+  "site": "https://www.google.com/chrome/",
   "start": [
     "Чтобы ссылки открывались в нём, нажмите «Сделать основным»",
     "Войдите в аккаунт, и закладки с паролями появятся сами"
@@ -12,5 +18,11 @@
     "winget": "Google.Chrome"
   },
   "open": "Google Chrome",
-  "after": "defaults"
+  "after": "defaults",
+  "icon": "3e3b7961ad364d0e79227e01be6f60fc68fc32b95dbed6c8fbf4cd035f6f418f",
+  "shots": [
+    "9485e8dd3f25c68db649ecd32c8d7eb8ecaad56b28deeb4e86db908f00c8e9ec",
+    "3b906854a6dbbca85c18982022ae1d181e5374689d2f08ac47ef69702d02701b",
+    "d468d576d8fa2889131f5273c63ad9fbfb3f7e75198fd01a51eb01a418c2f6d1"
+  ]
 }

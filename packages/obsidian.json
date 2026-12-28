@@ -2,13 +2,25 @@
   "id": "obsidian",
   "group": "papers",
   "name": "Obsidian",
-  "what": "Заметки со ссылками друг на друга, хранятся обычными файлами",
-  "who": "Учёба, база знаний, дневник",
+  "what": "Заметки, связанные между собой",
+  "about": [
+    "Заметки в формате Markdown, которые ссылаются друг на друга и складываются в карту связей. Хранятся обычными файлами в вашей папке.",
+    "Есть доска для схем, темы и больше тысячи дополнений от сообщества."
+  ],
+  "author": "Dynalist Inc.",
+  "license": "free",
+  "site": "https://obsidian.md/",
   "start": [
     "При первом запуске выберите папку, где будут лежать заметки"
   ],
   "source": {
     "winget": "Obsidian.Obsidian"
   },
-  "open": "Obsidian"
+  "open": "Obsidian",
+  "icon": "50f8151db2ded1ad79d396fc28d96c602414ddcdca1e41a0d8a5357d63d3a9af",
+  "shots": [
+    "eb47b63dacb7f54c0da932ddf18f2dac52e35704fc613c31cfccec0f4094aac8",
+    "56befc8d240a446e2b1a015beb7b889932af05c988feec1ef9d61661aea5073c",
+    "ded497091e1b437e476fb9afd8fa68e57c02435c6eeeb3657c9dd64def00806f"
+  ]
 }

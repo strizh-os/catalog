@@ -2,8 +2,14 @@
   "id": "thunderbird",
   "group": "talk",
   "name": "Thunderbird",
-  "what": "Почта из всех ящиков в одном окне",
-  "who": "Если почты больше одной",
+  "what": "Почта, календарь и контакты",
+  "about": [
+    "Почтовая программа, которая собирает все ящики в одном окне. Работает с Gmail, Яндексом, Mail.ru, Outlook и любой почтой по IMAP.",
+    "Есть календарь, адресная книга, поиск, фильтры и шифрование писем."
+  ],
+  "author": "Mozilla",
+  "license": "MPL-2.0",
+  "site": "https://www.thunderbird.net/",
   "start": [
     "Введите адрес и пароль, остальное он найдёт сам",
     "Для Gmail и Яндекса вход откроется в окне браузера"
@@ -11,6 +17,10 @@
   "source": {
     "winget": "Mozilla.Thunderbird"
   },
-  "need": "Почтовый ящик",
-  "open": "Thunderbird"
+  "open": "Thunderbird",
+  "icon": "880fbddbfc1a845dd03b45a5edf7649a06d3fd03421d9b3d24ca10080f39501a",
+  "shots": [
+    "faa1836774d893885d46d5de796807742630b7fc274981de62bf1bfaf4a79d46",
+    "da06e14de8f3da6ee3b4e295523d7d14c7ca06051b7e6c8dd18e24c8bfd051d7"
+  ]
 }
