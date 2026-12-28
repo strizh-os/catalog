@@ -1,0 +1,26 @@
+{
+  "id": "effectcraft",
+  "group": "art",
+  "name": "EffectCraft",
+  "what": "Анимация и видеоэффекты в духе After Effects",
+  "about": [
+    "Композиции, слои, ключевые кадры, выражения, трёхмерные камеры и свет, больше 300 эффектов и очередь вывода.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/effectcraft",
+  "start": [
+    "Создайте композицию и добавьте в неё слои"
+  ],
+  "source": {
+    "winget": "ArtCraft.EffectCraft"
+  },
+  "open": "EffectCraft",
+  "icon": "2269b303a1a05ddb99cbdb0b2efed0f8fd706b99b3a71d7daff645744d596e10",
+  "shots": [
+    "30b14ad918dc3f2ffcf813d526ad513061e841c3d48c8dc35d8cf8eeb432e654",
+    "d327401829f34bd2069ca7d31531db72776933619eba087a6fb68111813ebd54",
+    "3e534384d49b59ace4b84d4ec716991d35a43703f7925bf7e953900fceedb4a1"
+  ]
+}

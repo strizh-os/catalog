@@ -24,6 +24,23 @@
     "lead": "«Фото» и «Музыка» уже стоят. Здесь то, чего им не хватает."
   },
   {
+    "id": "art",
+    "name": "Творчество",
+    "icon": "E790",
+    "lead": "Рисование, обработка фото, вёрстка, монтаж видео и звука.",
+    "first": [
+      "krita",
+      "photocraft",
+      "gimp",
+      "inkscape",
+      "kdenlive",
+      "audacity",
+      "lightcraft",
+      "vectorcraft",
+      "filmcraft"
+    ]
+  },
+  {
     "id": "cloud",
     "name": "Облако",
     "icon": "E753",

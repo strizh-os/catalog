@@ -1,0 +1,26 @@
+{
+  "id": "lightcraft",
+  "group": "art",
+  "name": "LightCraft",
+  "what": "Фотоархив и проявка RAW в духе Lightroom",
+  "about": [
+    "Хранит снимки в одной библиотеке и обрабатывает их, не меняя исходные файлы: свет, цвет, кривые, маски, пресеты, сравнение «до и после».",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/lightcraft",
+  "start": [
+    "Добавьте папку со снимками и откройте любой из них в режиме Edit"
+  ],
+  "source": {
+    "winget": "ArtCraft.LightCraft"
+  },
+  "open": "LightCraft",
+  "icon": "52de604bbf18430f8a164496c44f91bd511dbcd95cc0bd867ed37a7c28c1c3ed",
+  "shots": [
+    "6da0ef4d853eebe24f06e364a7bf34918d8f1b9bc9ac87d48dfbcf8d56444a45",
+    "10e786222468bd922d86820d773a470c6147e796f0d5d78dd4f1b5a7279882c9",
+    "440948b89fa083a5e3852b19e56646906d6b44ef364d6b7a31f7c8494d8f1670"
+  ]
+}

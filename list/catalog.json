@@ -1,7 +1,7 @@
 {
  "format": 1,
  "needs": "0.9.4",
- "serial": 1798449573,
+ "serial": 1798454819,
  "groups": [
   {
    "id": "browser",
@@ -28,6 +28,12 @@
    "lead": "«Фото» и «Музыка» уже стоят. Здесь то, чего им не хватает."
   },
   {
+   "id": "art",
+   "name": "Творчество",
+   "icon": "E790",
+   "lead": "Рисование, обработка фото, вёрстка, монтаж видео и звука."
+  },
+  {
    "id": "cloud",
    "name": "Облако",
    "icon": "E753",
@@ -47,6 +53,236 @@
   }
  ],
  "packages": [
+  {
+   "id": "krita",
+   "group": "art",
+   "name": "Krita",
+   "what": "Цифровая живопись и рисунок",
+   "about": [
+    "Больше сотни кистей, поддержка графических планшетов и нажима пера, слои, маски, перспектива и помощники для ровных линий.",
+    "Умеет покадровую анимацию, открывает и сохраняет PSD."
+   ],
+   "author": "Krita Foundation",
+   "license": "GPL-3.0",
+   "site": "https://krita.org/",
+   "start": [
+    "Кисти открываются на панели справа, быстрый выбор вызывается правой кнопкой мыши"
+   ],
+   "source": {
+    "winget": "KDE.Krita"
+   },
+   "open": "Krita",
+   "icon": "14ec801db72f38ea092c822b336d0e7095ca911b75bf0c8d9aef00805c7e2e69",
+   "shots": [
+    "784b6bf8be4520df1e00e358c2a5835b6355704594bfffea2cd1dcc7d344e4a9",
+    "c1fa09ea827fe0371c4267d8a2f318434df9b4b97d9b693d60c382b4b0c675bf",
+    "c1bf4a3659136f34200f005451170e8d680bc09cca8229cddf1975696cbf20be"
+   ]
+  },
+  {
+   "id": "photocraft",
+   "group": "art",
+   "name": "PhotoCraft",
+   "what": "Редактор изображений в духе Photoshop",
+   "about": [
+    "Слои, маски, корректирующие слои, стили слоя, текст, кисти и фильтры. Меню, панели и сочетания клавиш расположены как в Photoshop.",
+    "Открывает и сохраняет PSD вместе со слоями.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/photocraft",
+   "start": [
+    "Откройте картинку или PSD через меню File или перетащите в окно"
+   ],
+   "source": {
+    "winget": "ArtCraft.PhotoCraft"
+   },
+   "open": "PhotoCraft",
+   "icon": "8491fcb945f5b981e6ffb05dd6064979623e9d28f3444e9b7f47610a76c13ccd",
+   "shots": [
+    "53e11a5f27290d4df40e057b56cd9943bd95b06cac7da782ee113caabf79d5ba",
+    "9c2323b61cf9df59a920b1900ba1727d3af420198477151e72afd39947cf1f75",
+    "fc849a6d9ce3742c1ab5cd4f7303a016c4f10984440b28250b2d70aac28321b4"
+   ]
+  },
+  {
+   "id": "gimp",
+   "group": "art",
+   "name": "GIMP",
+   "what": "Большой редактор изображений",
+   "about": [
+    "Редактор для фотографий и рисунков: слои, маски, кисти, цветокоррекция, фильтры. Открывает JPG, PNG, PSD, RAW и десятки других форматов.",
+    "Возможности расширяются дополнениями и скриптами."
+   ],
+   "author": "The GIMP Team",
+   "license": "GPL-3.0",
+   "site": "https://www.gimp.org/",
+   "start": [
+    "Свои рисунки он хранит в .xcf, а для .jpg и .png есть «Экспортировать как»"
+   ],
+   "source": {
+    "winget": "GIMP.GIMP.3"
+   },
+   "open": "GIMP",
+   "icon": "b05125dbaf28f3ee7505aa0ff6afb794d021d6b43c21c6420f6a7a0704270dc7",
+   "shots": [
+    "06184db3bb7db3eff658ae5e6f56ea4903bf66f40d3ca00f147cf21c6fe996e1",
+    "a3387b10a05c8836e6668dc528c1fec86866daef721c405096129b11c55884f1"
+   ]
+  },
+  {
+   "id": "inkscape",
+   "group": "art",
+   "name": "Inkscape",
+   "what": "Векторный редактор",
+   "about": [
+    "Логотипы, значки, схемы и иллюстрации, которые не теряют чёткость при любом размере: кривые, контуры, текст по кривой, градиенты.",
+    "Рабочий формат SVG, открывает PDF, EPS и AI."
+   ],
+   "author": "Inkscape Project",
+   "license": "GPL-3.0",
+   "site": "https://inkscape.org/",
+   "start": [
+    "Для картинки в .png выберите «Файл», «Экспортировать»"
+   ],
+   "source": {
+    "winget": "Inkscape.Inkscape"
+   },
+   "open": "Inkscape",
+   "icon": "f150970e05c57f208a0bfa783ef697b61373c3195d26634304ede94552dd5ff3",
+   "shots": [
+    "5513f24eadbcac042306de4d5b4d084adbe0ea7a910e65a25256b6d9cd4c6dd6",
+    "5abc7f011b300ae462df6a1ec469a53a6ef01c873bd74b052d8c4e10c0b939c0",
+    "2850d527c0accb9675224e075cbda735cd10de489232decce78b1804eed8617e"
+   ]
+  },
+  {
+   "id": "kdenlive",
+   "group": "art",
+   "name": "Kdenlive",
+   "what": "Монтаж видео",
+   "about": [
+    "Много дорожек видео и звука, переходы, эффекты, титры, цветокоррекция и субтитры. Понимает почти все форматы видео.",
+    "Для тяжёлых роликов делает лёгкие копии, чтобы монтаж шёл плавно."
+   ],
+   "author": "KDE",
+   "license": "GPL-3.0",
+   "site": "https://kdenlive.org/",
+   "start": [
+    "Перетащите видео в корзину проекта, а оттуда на дорожку",
+    "Готовый ролик делает кнопка «Сборка»"
+   ],
+   "source": {
+    "winget": "KDE.Kdenlive"
+   },
+   "open": "Kdenlive",
+   "icon": "4be8664d810a86ac035582d34391d6711fdbcb906e43ba2037da07c6cd7a52e6",
+   "shots": [
+    "3f7cfc4fe4635338a0de69d7a6046ba83c8a9c05aa1ed0625e878ee8f539742f",
+    "102d262b3fb935fa2d0d8c624441ee21be448a308818d0032d4a7c97eb6fc040",
+    "d285d7042febed2996ac62ed51bacc4ad189b88d9def3a7e779427ba6b343b88"
+   ]
+  },
+  {
+   "id": "audacity",
+   "group": "art",
+   "name": "Audacity",
+   "what": "Запись и обработка звука",
+   "about": [
+    "Записывает микрофон и звук компьютера, режет и склеивает, убирает шум, выравнивает громкость, накладывает эффекты.",
+    "Работает с MP3, WAV, FLAC и OGG, поддерживает плагины VST3."
+   ],
+   "author": "Audacity Team",
+   "license": "GPL-3.0",
+   "site": "https://www.audacityteam.org/",
+   "start": [
+    "Проект хранится в формате Audacity, а для .mp3 есть «Экспорт аудио»"
+   ],
+   "source": {
+    "winget": "Audacity.Audacity"
+   },
+   "open": "Audacity",
+   "icon": "a00511cb07ef66c4087c2d9aa77a69d34611a6141f7c14f3420fd12949f54501"
+  },
+  {
+   "id": "lightcraft",
+   "group": "art",
+   "name": "LightCraft",
+   "what": "Фотоархив и проявка RAW в духе Lightroom",
+   "about": [
+    "Хранит снимки в одной библиотеке и обрабатывает их, не меняя исходные файлы: свет, цвет, кривые, маски, пресеты, сравнение «до и после».",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/lightcraft",
+   "start": [
+    "Добавьте папку со снимками и откройте любой из них в режиме Edit"
+   ],
+   "source": {
+    "winget": "ArtCraft.LightCraft"
+   },
+   "open": "LightCraft",
+   "icon": "52de604bbf18430f8a164496c44f91bd511dbcd95cc0bd867ed37a7c28c1c3ed",
+   "shots": [
+    "6da0ef4d853eebe24f06e364a7bf34918d8f1b9bc9ac87d48dfbcf8d56444a45",
+    "10e786222468bd922d86820d773a470c6147e796f0d5d78dd4f1b5a7279882c9",
+    "440948b89fa083a5e3852b19e56646906d6b44ef364d6b7a31f7c8494d8f1670"
+   ]
+  },
+  {
+   "id": "vectorcraft",
+   "group": "art",
+   "name": "VectorCraft",
+   "what": "Векторная графика в духе Illustrator",
+   "about": [
+    "Логотипы, плакаты, схемы и иллюстрации: перо, кривые Безье, обтравочные маски, градиентные сетки, переходы и несколько монтажных областей.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/vectorcraft",
+   "start": [
+    "Создайте документ и выберите размер листа"
+   ],
+   "source": {
+    "winget": "ArtCraft.VectorCraft"
+   },
+   "open": "VectorCraft",
+   "icon": "cb6a87d9b90e6fd97b11a28935727cc6273414b9f6a86f4216ee0adf7d8b7d2f",
+   "shots": [
+    "c0e3a20eddcbb0df633e64da860116c5d5b0e5d7981c8034fd7f2312def46cff",
+    "24d6bea2463845d289d1b84e7b3dac24d2f5d0e1deb435bf55fcbd27dfc4d80b",
+    "f90d24a7c3ff41e60dac618ecbb59c1a205907af1a35056abd553905bef9dde3"
+   ]
+  },
+  {
+   "id": "filmcraft",
+   "group": "art",
+   "name": "FilmCraft",
+   "what": "Монтаж видео в духе Premiere",
+   "about": [
+    "Монтажный стол с дорожками видео и звука: обрезка, склейка, переходы, титры, цвет и вывод готового ролика.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/filmcraft",
+   "start": [
+    "Добавьте видео в проект и перетащите его на дорожку"
+   ],
+   "source": {
+    "winget": "ArtCraft.FilmCraft"
+   },
+   "open": "FilmCraft",
+   "icon": "2e795e2b1fffab53dd20f2e23bced12b66e8074341dfcc9a1d7890286f6a7844",
+   "shots": [
+    "4ea4a859f76b496971573a5b164c8c29eec22d0d451eadb093699c5279918365",
+    "9a85772c930a15266c1f4358a6e478e59f7602a5371f398a3a997cc63bb4dfc0",
+    "1f56b245ac0e0d1b8040079c79222730b97c2be182de48fb32d6dc2877f211ad"
+   ]
+  },
   {
    "id": "bitwarden",
    "group": "safe",
@@ -104,6 +340,30 @@
    ]
   },
   {
+   "id": "designcraft",
+   "group": "art",
+   "name": "DesignCraft",
+   "what": "Вёрстка журналов и буклетов в духе InDesign",
+   "about": [
+    "Развороты, шаблоны страниц, связанные колонки, обтекание картинок текстом, стили и перенос слов.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/designcraft",
+   "start": [
+    "Готовый пример журнала откроется через Help, Sample Document"
+   ],
+   "source": {
+    "winget": "ArtCraft.DesignCraft"
+   },
+   "open": "DesignCraft",
+   "icon": "d11c6651d40fcf742546c257af21af6d7b040340e6ead9d9d2eb32c65b2c26e2",
+   "shots": [
+    "5f45fea4f09337960841a6dd3ff875b4b239fc4f8c4b700f5498094bd1061385"
+   ]
+  },
+  {
    "id": "discord",
    "group": "talk",
    "name": "Discord",
@@ -151,6 +411,32 @@
     "cloud": "dropbox"
    },
    "icon": "2b89c4c1ee974588729ff0b5467c01d97bac893ded764405d03a7e39efc2e1a2"
+  },
+  {
+   "id": "effectcraft",
+   "group": "art",
+   "name": "EffectCraft",
+   "what": "Анимация и видеоэффекты в духе After Effects",
+   "about": [
+    "Композиции, слои, ключевые кадры, выражения, трёхмерные камеры и свет, больше 300 эффектов и очередь вывода.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/effectcraft",
+   "start": [
+    "Создайте композицию и добавьте в неё слои"
+   ],
+   "source": {
+    "winget": "ArtCraft.EffectCraft"
+   },
+   "open": "EffectCraft",
+   "icon": "2269b303a1a05ddb99cbdb0b2efed0f8fd706b99b3a71d7daff645744d596e10",
+   "shots": [
+    "30b14ad918dc3f2ffcf813d526ad513061e841c3d48c8dc35d8cf8eeb432e654",
+    "d327401829f34bd2069ca7d31531db72776933619eba087a6fb68111813ebd54",
+    "3e534384d49b59ace4b84d4ec716991d35a43703f7925bf7e953900fceedb4a1"
+   ]
   },
   {
    "id": "epic",
@@ -206,31 +492,6 @@
     "c4618f431ff7f4f3d07d7dd69940a525c345a1ab0bf02a33986e2c9e483a450d",
     "0a853eaa416d8cef8532721c58eb688c4ab65bbe50c61824fe61559e6c8f00b5",
     "5e8bcd2087ad528392b79133cf7944c69fd33111d7fee7353cc40bc567d64caa"
-   ]
-  },
-  {
-   "id": "gimp",
-   "group": "media",
-   "name": "GIMP",
-   "what": "Большой редактор изображений",
-   "about": [
-    "Редактор для фотографий и рисунков: слои, маски, кисти, цветокоррекция, фильтры. Открывает JPG, PNG, PSD, RAW и десятки других форматов.",
-    "Возможности расширяются дополнениями и скриптами."
-   ],
-   "author": "The GIMP Team",
-   "license": "GPL-3.0",
-   "site": "https://www.gimp.org/",
-   "start": [
-    "Свои рисунки он хранит в .xcf, а для .jpg и .png есть «Экспортировать как»"
-   ],
-   "source": {
-    "winget": "GIMP.GIMP.3"
-   },
-   "open": "GIMP",
-   "icon": "b05125dbaf28f3ee7505aa0ff6afb794d021d6b43c21c6420f6a7a0704270dc7",
-   "shots": [
-    "06184db3bb7db3eff658ae5e6f56ea4903bf66f40d3ca00f147cf21c6fe996e1",
-    "a3387b10a05c8836e6668dc528c1fec86866daef721c405096129b11c55884f1"
    ]
   },
   {
@@ -381,6 +642,32 @@
    ]
   },
   {
+   "id": "pdfcraft",
+   "group": "art",
+   "name": "PdfCraft",
+   "what": "Работа с PDF в духе Acrobat",
+   "about": [
+    "Чтение, поиск и заметки, перестановка страниц, объединение и разделение файлов, формы и защита паролем.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+   ],
+   "author": "ArtCraft",
+   "license": "Apache-2.0",
+   "site": "https://github.com/storytold/pdfcraft",
+   "start": [
+    "Откройте PDF, инструменты лежат на панели слева"
+   ],
+   "source": {
+    "winget": "ArtCraft.PdfCraft"
+   },
+   "open": "PdfCraft",
+   "icon": "215e1a112ed6ff00e5cb9affbac79b41b2ac5be254428a5ff3bd1510e7f2f07d",
+   "shots": [
+    "241ad7ab655c8eb1392fa5446583b22c0dc4991d4ae4571ce5634c4a9d0d614f",
+    "b737042310908bf16b1686c6c43429c2e3fc61f112e3602bde9768c40ddc63bf",
+    "3336acd532fc76d3e33cc0c8cd3bcfbb358fb89fc4b4cf5ec565bba0f55319b5"
+   ]
+  },
+  {
    "id": "qbittorrent",
    "group": "media",
    "name": "qBittorrent",
@@ -476,6 +763,7 @@
    "start": [
     "Откройте TG-Cloud и войдите в свой Telegram",
     "Создайте диск: это закрытый канал, который видите только вы",
+    "Чтобы диски были видны в «Файлах», включите в настройках TG-Cloud «Показывать диск в RustyFiles»",
     "Не храните там единственную копию важного: Telegram может закрыть аккаунт"
    ],
    "source": {
@@ -484,6 +772,7 @@
     "sha256": "cf2bdd4c07b178e7ca660c2636c6e3865a63815e63c24b36303eb5b7b6e89bc1"
    },
    "open": "TG-Cloud",
+   "after": "clouds",
    "version": "1.9.3",
    "icon": "64ee0dc82f8e95eee0b0bf8613172412c42969eccd85dc9cc8743f033083cfff"
   },
@@ -493,7 +782,7 @@
    "name": "Thunderbird",
    "what": "Почта, календарь и контакты",
    "about": [
-    "Почтовая программа, которая собирает все ящики в одном окне. Работает с Gmail, Яндексом, Mail.ru, Outlook и любой почтой по IMAP.",
+    "Почтовая программа, которая собирает все ящики в одном окне. Работает с Gmail, Outlook, Mail.ru и любой почтой по IMAP.",
     "Есть календарь, адресная книга, поиск, фильтры и шифрование писем."
    ],
    "author": "Mozilla",
@@ -501,7 +790,7 @@
    "site": "https://www.thunderbird.net/",
    "start": [
     "Введите адрес и пароль, остальное он найдёт сам",
-    "Для Gmail и Яндекса вход откроется в окне браузера"
+    "Для Gmail вход откроется в окне браузера"
    ],
    "source": {
     "winget": "Mozilla.Thunderbird"
@@ -559,56 +848,6 @@
     "webdav": true
    },
    "icon": "eea6494dc24e1a9a3a8b3ce268eca105e6507ac91d9a94127e0fbe980b944169"
-  },
-  {
-   "id": "yandex-browser",
-   "group": "browser",
-   "name": "Яндекс Браузер",
-   "what": "Браузер с Алисой и переводом видео",
-   "about": [
-    "Браузер с голосовым помощником Алисой, переводом видео и страниц, пересказом статей и защитой от опасных сайтов.",
-    "Закладки и пароли синхронизируются через аккаунт Яндекса. Расширения ставятся из магазина Chrome."
-   ],
-   "author": "Яндекс",
-   "license": "free",
-   "site": "https://browser.yandex.ru/",
-   "start": [
-    "Чтобы ссылки открывались в нём, нажмите «Сделать основным»",
-    "Перевод видео включается кнопкой поверх ролика"
-   ],
-   "source": {
-    "winget": "Yandex.Browser"
-   },
-   "open": "Yandex",
-   "after": "defaults",
-   "icon": "840fb1a5b33be8b8aac901302b729ad63278705a2cdb7dbec22338216fbe1a41",
-   "shots": [
-    "cb4690d0e10f23b161e6e5080cbedea0913ede7b04727ced7a2c942af4cb075c",
-    "cc8cadf85ea1f2991ccd34a56dd2be60ea79c3294ab450fb97545279b83a15b1",
-    "cf7a882972f143180c8349bbb070b1a91238558f19d6625c28030e8bbecc3d81",
-    "b9110eb090391d832eef45e065d207f93e24f37f576cf0cdaa3688b86471979c"
-   ]
-  },
-  {
-   "id": "yandex-disk",
-   "group": "cloud",
-   "name": "Яндекс Диск",
-   "what": "Облачный диск Яндекса в «Файлах»",
-   "about": [
-    "Файлы с Яндекс Диска открываются прямо в «Файлах», как на обычном диске. Отдельная программа не ставится, место на компьютере не занимается: файл скачивается, когда его открывают."
-   ],
-   "author": "Яндекс",
-   "license": "service",
-   "site": "https://disk.yandex.ru/",
-   "start": [
-    "Нажмите «Подключить»: откроется браузер",
-    "Войдите в свой аккаунт и разрешите доступ приложению rclone: через него «Файлы» работают с облаком",
-    "Диск появится в «Файлах» слева, в разделе «Облако и Linux»"
-   ],
-   "source": {
-    "cloud": "yandex"
-   },
-   "icon": "0e30cbbadf64a40e4fbb3fd7df46e85468d18bc8b39cc534fb4b1542d6354f73"
   },
   {
    "id": "zoom",

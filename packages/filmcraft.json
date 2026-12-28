@@ -1,0 +1,26 @@
+{
+  "id": "filmcraft",
+  "group": "art",
+  "name": "FilmCraft",
+  "what": "Монтаж видео в духе Premiere",
+  "about": [
+    "Монтажный стол с дорожками видео и звука: обрезка, склейка, переходы, титры, цвет и вывод готового ролика.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/filmcraft",
+  "start": [
+    "Добавьте видео в проект и перетащите его на дорожку"
+  ],
+  "source": {
+    "winget": "ArtCraft.FilmCraft"
+  },
+  "open": "FilmCraft",
+  "icon": "2e795e2b1fffab53dd20f2e23bced12b66e8074341dfcc9a1d7890286f6a7844",
+  "shots": [
+    "4ea4a859f76b496971573a5b164c8c29eec22d0d451eadb093699c5279918365",
+    "9a85772c930a15266c1f4358a6e478e59f7602a5371f398a3a997cc63bb4dfc0",
+    "1f56b245ac0e0d1b8040079c79222730b97c2be182de48fb32d6dc2877f211ad"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "audacity",
+  "group": "art",
+  "name": "Audacity",
+  "what": "Запись и обработка звука",
+  "about": [
+    "Записывает микрофон и звук компьютера, режет и склеивает, убирает шум, выравнивает громкость, накладывает эффекты.",
+    "Работает с MP3, WAV, FLAC и OGG, поддерживает плагины VST3."
+  ],
+  "author": "Audacity Team",
+  "license": "GPL-3.0",
+  "site": "https://www.audacityteam.org/",
+  "start": [
+    "Проект хранится в формате Audacity, а для .mp3 есть «Экспорт аудио»"
+  ],
+  "source": {
+    "winget": "Audacity.Audacity"
+  },
+  "open": "Audacity",
+  "icon": "a00511cb07ef66c4087c2d9aa77a69d34611a6141f7c14f3420fd12949f54501"
+}

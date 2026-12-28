@@ -1,0 +1,26 @@
+{
+  "id": "vectorcraft",
+  "group": "art",
+  "name": "VectorCraft",
+  "what": "Векторная графика в духе Illustrator",
+  "about": [
+    "Логотипы, плакаты, схемы и иллюстрации: перо, кривые Безье, обтравочные маски, градиентные сетки, переходы и несколько монтажных областей.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/vectorcraft",
+  "start": [
+    "Создайте документ и выберите размер листа"
+  ],
+  "source": {
+    "winget": "ArtCraft.VectorCraft"
+  },
+  "open": "VectorCraft",
+  "icon": "cb6a87d9b90e6fd97b11a28935727cc6273414b9f6a86f4216ee0adf7d8b7d2f",
+  "shots": [
+    "c0e3a20eddcbb0df633e64da860116c5d5b0e5d7981c8034fd7f2312def46cff",
+    "24d6bea2463845d289d1b84e7b3dac24d2f5d0e1deb435bf55fcbd27dfc4d80b",
+    "f90d24a7c3ff41e60dac618ecbb59c1a205907af1a35056abd553905bef9dde3"
+  ]
+}

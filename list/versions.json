@@ -1,4 +1,8 @@
 {
+ "audacity": {
+  "size": 49823744,
+  "version": "4.0.2.263060742"
+ },
  "bitwarden": {
   "size": 210551998,
   "version": "2026.11.2"
@@ -7,13 +11,25 @@
   "size": 177389568,
   "version": "159.0.8154.113"
  },
+ "designcraft": {
+  "size": 146006016,
+  "version": "0.23.0"
+ },
  "discord": {
   "size": 164678072,
   "version": "1.0.9275"
  },
+ "effectcraft": {
+  "size": 92237824,
+  "version": "0.27.0"
+ },
  "epic": {
   "size": 264237056,
   "version": "1.3.210.0"
+ },
+ "filmcraft": {
+  "size": 100470784,
+  "version": "0.21.1"
  },
  "firefox": {
   "size": 97443160,
@@ -23,9 +39,25 @@
   "size": 185816224,
   "version": "3.2.8.0"
  },
+ "inkscape": {
+  "size": 170323968,
+  "version": "1.4.4"
+ },
+ "kdenlive": {
+  "size": 137094240,
+  "version": "26.12.0"
+ },
+ "krita": {
+  "size": 165679320,
+  "version": "5.3.5.0"
+ },
  "libreoffice": {
   "size": 376360960,
   "version": "26.8.4.1"
+ },
+ "lightcraft": {
+  "size": 137617408,
+  "version": "0.24.0"
  },
  "obs": {
   "size": 193809816,
@@ -38,6 +70,14 @@
  "onlyoffice": {
   "size": 299860896,
   "version": "10.0.0"
+ },
+ "pdfcraft": {
+  "size": 129761280,
+  "version": "0.23.2"
+ },
+ "photocraft": {
+  "size": 171552768,
+  "version": "0.24.6"
  },
  "qbittorrent": {
   "size": 50744180,
@@ -55,13 +95,13 @@
   "size": 90004424,
   "version": "162.0"
  },
+ "vectorcraft": {
+  "size": 201986048,
+  "version": "0.27.0"
+ },
  "vlc": {
   "size": 46269360,
   "version": "3.0.24"
- },
- "yandex-browser": {
-  "size": 231117008,
-  "version": "26.12.1.2556"
  },
  "zoom": {
   "size": 222436864,

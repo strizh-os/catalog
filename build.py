@@ -9,7 +9,7 @@ HERE = pathlib.Path(__file__).parent
 TEXT = {"id", "group", "name", "what", "author", "license", "site", "icon"}
 # The version of StrizhOS that understands everything in the list.
 NEEDS = "0.9.4"
-CLOUDS = {"drive", "yandex", "onedrive", "dropbox", "box", "pcloud", "mega"}
+CLOUDS = {"drive", "onedrive", "dropbox", "box", "pcloud", "mega"}
 
 
 def check(p, file, groups):
@@ -23,11 +23,11 @@ def check(p, file, groups):
     if not p.get("start") or not all(isinstance(s, str) and s for s in p["start"]): bad("say how to start")
     if not p.get("about") or not all(isinstance(s, str) and s for s in p["about"]): bad("about is missing")
     if not re.fullmatch(r"https://[\w./-]+", p["site"], re.A): bad("bad site")
-    if not re.fullmatch(r"free|service|[A-Z]+-\d\.\d", p["license"]): bad("license is free, service or an SPDX name")
+    if not re.fullmatch(r"free|service|[A-Za-z]+-\d\.\d", p["license"]): bad("license is free, service or an SPDX name")
     if not re.fullmatch(r"\d[\w.]{0,39}", p.get("version", "0"), re.A): bad("bad version")
     for m in [p["icon"], *p.get("shots", [])]:
         if not re.fullmatch(r"[0-9a-f]{64}", m) or not (f := HERE / "media" / f"{m}.webp").exists() or hashlib.sha256(f.read_bytes()).hexdigest() != m: bad(f"no picture {m}")
-    if p.get("after", "defaults") != "defaults": bad("unknown after")
+    if p.get("after", "defaults") not in ("defaults", "clouds"): bad("unknown after")
     s = p.get("source", {})
     match sorted(s):
         case ["winget"] if re.fullmatch(r"[A-Za-z0-9][\w+-]*(\.[\w+-]+)+", s["winget"]): pass
@@ -46,6 +46,10 @@ def main():
     groups = json.loads((HERE / "groups.json").read_text("utf-8")); names = [g["id"] for g in groups]; packages = []
     for f in sorted((HERE / "packages").glob("*.json")):
         p = json.loads(f.read_text("utf-8")); check(p, f, names); packages.append(p)
+    # What a group wants to show first; the rest follows by the name of the file.
+    first = [i for g in groups for i in g.pop("first", [])]
+    if lost := set(first) - {p["id"] for p in packages}: sys.exit(f"no such package {sorted(lost)}")
+    packages.sort(key=lambda p: first.index(p["id"]) if p["id"] in first else len(first))
     if len({p["name"] for p in packages}) != len(packages): sys.exit("two packages have the same name")
     used = {m for p in packages for m in [p["icon"], *p.get("shots", [])]}
     if spare := [f.name for f in (HERE / "media").iterdir() if f.stem not in used]: sys.exit(f"nobody uses {spare}")

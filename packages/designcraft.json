@@ -1,0 +1,24 @@
+{
+  "id": "designcraft",
+  "group": "art",
+  "name": "DesignCraft",
+  "what": "Вёрстка журналов и буклетов в духе InDesign",
+  "about": [
+    "Развороты, шаблоны страниц, связанные колонки, обтекание картинок текстом, стили и перенос слов.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/designcraft",
+  "start": [
+    "Готовый пример журнала откроется через Help, Sample Document"
+  ],
+  "source": {
+    "winget": "ArtCraft.DesignCraft"
+  },
+  "open": "DesignCraft",
+  "icon": "d11c6651d40fcf742546c257af21af6d7b040340e6ead9d9d2eb32c65b2c26e2",
+  "shots": [
+    "5f45fea4f09337960841a6dd3ff875b4b239fc4f8c4b700f5498094bd1061385"
+  ]
+}

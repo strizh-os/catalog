@@ -1,0 +1,27 @@
+{
+  "id": "photocraft",
+  "group": "art",
+  "name": "PhotoCraft",
+  "what": "Редактор изображений в духе Photoshop",
+  "about": [
+    "Слои, маски, корректирующие слои, стили слоя, текст, кисти и фильтры. Меню, панели и сочетания клавиш расположены как в Photoshop.",
+    "Открывает и сохраняет PSD вместе со слоями.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/photocraft",
+  "start": [
+    "Откройте картинку или PSD через меню File или перетащите в окно"
+  ],
+  "source": {
+    "winget": "ArtCraft.PhotoCraft"
+  },
+  "open": "PhotoCraft",
+  "icon": "8491fcb945f5b981e6ffb05dd6064979623e9d28f3444e9b7f47610a76c13ccd",
+  "shots": [
+    "53e11a5f27290d4df40e057b56cd9943bd95b06cac7da782ee113caabf79d5ba",
+    "9c2323b61cf9df59a920b1900ba1727d3af420198477151e72afd39947cf1f75",
+    "fc849a6d9ce3742c1ab5cd4f7303a016c4f10984440b28250b2d70aac28321b4"
+  ]
+}

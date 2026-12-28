@@ -1,0 +1,26 @@
+{
+  "id": "pdfcraft",
+  "group": "art",
+  "name": "PdfCraft",
+  "what": "Работа с PDF в духе Acrobat",
+  "about": [
+    "Чтение, поиск и заметки, перестановка страниц, объединение и разделение файлов, формы и защита паролем.",
+    "Программа молодая и быстро меняется, часть возможностей ещё в работе."
+  ],
+  "author": "ArtCraft",
+  "license": "Apache-2.0",
+  "site": "https://github.com/storytold/pdfcraft",
+  "start": [
+    "Откройте PDF, инструменты лежат на панели слева"
+  ],
+  "source": {
+    "winget": "ArtCraft.PdfCraft"
+  },
+  "open": "PdfCraft",
+  "icon": "215e1a112ed6ff00e5cb9affbac79b41b2ac5be254428a5ff3bd1510e7f2f07d",
+  "shots": [
+    "241ad7ab655c8eb1392fa5446583b22c0dc4991d4ae4571ce5634c4a9d0d614f",
+    "b737042310908bf16b1686c6c43429c2e3fc61f112e3602bde9768c40ddc63bf",
+    "3336acd532fc76d3e33cc0c8cd3bcfbb358fb89fc4b4cf5ec565bba0f55319b5"
+  ]
+}

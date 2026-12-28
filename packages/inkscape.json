@@ -1,0 +1,26 @@
+{
+  "id": "inkscape",
+  "group": "art",
+  "name": "Inkscape",
+  "what": "Векторный редактор",
+  "about": [
+    "Логотипы, значки, схемы и иллюстрации, которые не теряют чёткость при любом размере: кривые, контуры, текст по кривой, градиенты.",
+    "Рабочий формат SVG, открывает PDF, EPS и AI."
+  ],
+  "author": "Inkscape Project",
+  "license": "GPL-3.0",
+  "site": "https://inkscape.org/",
+  "start": [
+    "Для картинки в .png выберите «Файл», «Экспортировать»"
+  ],
+  "source": {
+    "winget": "Inkscape.Inkscape"
+  },
+  "open": "Inkscape",
+  "icon": "f150970e05c57f208a0bfa783ef697b61373c3195d26634304ede94552dd5ff3",
+  "shots": [
+    "5513f24eadbcac042306de4d5b4d084adbe0ea7a910e65a25256b6d9cd4c6dd6",
+    "5abc7f011b300ae462df6a1ec469a53a6ef01c873bd74b052d8c4e10c0b939c0",
+    "2850d527c0accb9675224e075cbda735cd10de489232decce78b1804eed8617e"
+  ]
+}
