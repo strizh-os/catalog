@@ -1,0 +1,12 @@
+{
+    "format":  1,
+    "kind":  "system",
+    "serial":  1798544396,
+    "version":  "0.9.4",
+    "url":  "https://github.com/strizh-os/strizh/releases/download/v0.9.4/strizh-0.9.4.zip",
+    "size":  113061051,
+    "sha256":  "19478f60fc3267909201c06659fe57d06ce8f1d047b59c3f6c862096f3584c5c",
+    "notes":  [
+                  "Первый пробный выпуск"
+              ]
+}
